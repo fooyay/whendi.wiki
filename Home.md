@@ -2,6 +2,18 @@
 
 ## Bootstrap Theme Options
 
+### Himu
+
+https://shapebootstrap.net/item/1525205-himu-free-responsive-bootstrap-template
+
+
+
+### Tempo
+studio, agency
+http://www.365bootstrap.com/159/tempo-free-bootstrap-theme.html
+
+SPA, fixed navbar, transparent bg in navbar until it scrolls up some. Requires backlink?
+
 ### Agency
 For agencies and small businesses.  
 https://startbootstrap.com/template-overviews/agency/
